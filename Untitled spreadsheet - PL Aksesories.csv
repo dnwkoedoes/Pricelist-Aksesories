@@ -1,0 +1,471 @@
+KETERANGAN,MERK,TYPE,HARGA
+Printer,EPSON,L121,1500000
+Printer,EPSON,L3211,2100000
+Printer,EPSON,L3251,2475000
+Printer,EPSON,L3550,-
+Printer,EPSON,L4360,3850000
+Printer,EPSON,L5290,3900000
+Printer,EPSON,L5590,-
+Printer,EPSON,L6370,-
+Printer,EPSON,L6390,-
+Printer,EPSON,L6460,-
+Printer,EPSON,L6490,-
+Printer,EPSON,L6550,14600000
+Printer,EPSON,L6580,17550000
+Printer,EPSON,L8050,-
+Printer,EPSON,L11050,6500000
+Printer,EPSON,L14150,7400000
+Printer,EPSON,L18050,8850000
+Printer,EPSON,L15150,13600000
+Printer,EPSON,M15140,8000000
+Printer,EPSON,LQ310,3350000
+Printer,EPSON,LX310,3150000
+Printer,EPSON,LQ2190,8800000
+Printer,EPSON,PLQ35,7500000
+Printer,EPSON,PLQ50,-
+Printer,EPSON,WFC5390,7000000
+Printer,EPSON,WFC5890,8700000
+Printer,EPSON,TMU220II - D USB,2265000
+Printer,EPSON,TMU220II - D LAN,2315000
+Printer,EPSON,TMU220II - B USB,2675000
+Printer,EPSON,TMU220II - B LAN,2725000
+Proyektor,EPSON,EB-E01,5250000
+Proyektor,EPSON,EB-E600,5750000
+Proyektor,EPSON,EB-X600,5150000
+Proyektor,EPSON,EB-X52,6400000
+Proyektor,EPSON,EB-W53,7200000
+Proyektor,EPSON,EB-W55,8350000
+Scanner,EPSON,ES50,2250000
+Scanner,EPSON,ES60W,2300000
+Scanner,EPSON,DS410,6100000
+Scanner,EPSON,DS530II,9100000
+Scanner,EPSON,DS570WII,10500000
+Scanner,EPSON,DS770II,12500000
+Scanner,EPSON,DS790WN,-
+Scanner,EPSON,DS870,15200000
+Scanner,EPSON,DS1730,7500000
+Tinta,EPSON SUPPLIES,003 BLACK,87000
+Tinta,EPSON SUPPLIES,003 CYAN,87000
+Tinta,EPSON SUPPLIES,003 MAGENTA,87000
+Tinta,EPSON SUPPLIES,003 YELLOW,87000
+Tinta,EPSON SUPPLIES,664 BLACK,87000
+Tinta,EPSON SUPPLIES,664 CYAN,87000
+Tinta,EPSON SUPPLIES,664 MAGENTA,87000
+Tinta,EPSON SUPPLIES,664 YELLOW,87000
+Tinta,EPSON SUPPLIES,001 BLACK,175000
+Tinta,EPSON SUPPLIES,001 CYAN,117000
+Tinta,EPSON SUPPLIES,001 MAGENTA,117000
+Tinta,EPSON SUPPLIES,001 YELLOW,117000
+Tinta,EPSON SUPPLIES,057 BLACK,200000
+Tinta,EPSON SUPPLIES,057 CYAN,200000
+Tinta,EPSON SUPPLIES,057 MAGENTA,200000
+Tinta,EPSON SUPPLIES,057 YELLOW,200000
+Tinta,EPSON SUPPLIES,057 LIGHT CYAN,200000
+Tinta,EPSON SUPPLIES,057 LIGHT MAGENTA,200000
+Tinta,EPSON SUPPLIES,673 BLACK,138000
+Tinta,EPSON SUPPLIES,673 CYAN,138000
+Tinta,EPSON SUPPLIES,673 MAGENTA,138000
+Tinta,EPSON SUPPLIES,673 YELLOW,138000
+Tinta,EPSON SUPPLIES,673 LIGHT CYAN,138000
+Tinta,EPSON SUPPLIES,673 LIGHT MAGENTA,138000
+Tinta,EPSON SUPPLIES,008 BLACK,275000
+Tinta,EPSON SUPPLIES,008 CYAN,240000
+Tinta,EPSON SUPPLIES,008 MAGENTA,240000
+Tinta,EPSON SUPPLIES,008 YELLOW,240000
+Tinta,EPSON SUPPLIES,005 BLACK,155000
+Tinta,EPSON SUPPLIES,774 BLACK,185000
+Ribbon,EPSON SUPPLIES,ERC 38,40000
+Ribbon,EPSON SUPPLIES,LX300 LX310,38000
+Ribbon,EPSON SUPPLIES,PLQ20,525000
+Ribbon Cartridge,EPSON SUPPLIES,LX310,50000
+Ribbon Cartridge,EPSON SUPPLIES,LX300,50000
+Ribbon Cartridge,EPSON SUPPLIES,LQ310,70000
+Ribbon Cartridge,EPSON SUPPLIES,LQ2190,185000
+Maintenance Box,EPSON SUPPLIES,T04D1 MB,155000
+Printer,HP,Smarttank 210,1725000
+Printer,HP,Smarttank 215,-
+Printer,HP,Smarttank 523,1650000
+Printer,HP,Smarttank 583,1950000
+Printer,HP,Smarttank 520,-
+Printer,HP,Smarttank 580,1875000
+Printer,HP,Smarttank 615,3750000
+Printer,HP,Smarttank 620,3225000
+Printer,HP,Smarttank 670,3255000
+Printer,HP,Smarttank 720,3750000
+Printer,HP,Smarttank 750,3950000
+Printer,HP,Office Jet 200,3525000
+Printer,HP,Office Jet 250,5800000
+Printer,HP,Office Jet 9720,3875000
+Printer,HP,Office Jet 9730,5500000
+Printer,HP,108A Monochrome,1680000
+Printer,HP,108W Monochrome,2000000
+Printer,HP,M211D Monochrome,1800000
+Printer,HP,M211DW Monochrome,2150000
+Printer,HP,4003DN Monochrome,5750000
+Printer,HP,4003DW Monochrome,6950000
+Printer,HP,M406DN Monochrome,6950000
+Printer,HP,M501DN Monochrome,8800000
+Printer,HP,M507DN Monochrome,13200000
+Printer,HP,M611DN Monochrome,22750000
+Printer,HP,M612DN Monochrome,31300000
+Printer,HP,M706N Monochrome,17300000
+Printer,HP,M712N Monochrome,23700000
+Printer,HP,M712DN Monochrome,31900000
+Printer,HP,M806DN Monochrome,2000000
+Printer,HP,M806X+ Monochrome,2000000
+Printer,HP,136A Monochrome,2490000
+Printer,HP,136W Monochrome,2675000
+Printer,HP,139FNW Monochrome,3225000
+Printer,HP,M236DW Monochrome,2900000
+Printer,HP,M236SDW Monochrome,3400000
+Printer,HP,3103FDN Monochrome,5900000
+Printer,HP,3103FDW Monochrome,6650000
+Printer,HP,M4103FDN Monochrome,9500000
+Printer,HP,M4103FDW Monochrome,10500000
+Printer,HP,M430F Monochrome,10650000
+Printer,HP,M528DN Monochrome,26600000
+Printer,HP,M634DN Monochrome,32250000
+Printer,HP,M440NDA Monochrome,10800000
+Printer,HP,M435NW Monochrome,13000000
+Printer,HP,M725DN Monochrome,43000000
+Printer,HP,150A Color,2990000
+Printer,HP,150NW Color,3450000
+Printer,HP,3203DN Color,7250000
+Printer,HP,3203DW Color,7700000
+Printer,HP,4203DN Color,13250000
+Printer,HP,4203DW Color,16150000
+Printer,HP,M455DN Color,12000000
+Printer,HP,M554DN Color,15000000
+Printer,HP,57000DN Color,19010000
+Printer,HP,6700DN Color,26400000
+Printer,HP,CP5225N Color,21600000
+Printer,HP,CP5225DN Color,24100000
+Printer,HP,M751DN Color,53950000
+Printer,HP,M856DN Color,62500000
+Printer,HP,178NW Color,5100000
+Printer,HP,179FNW Color,5950000
+Printer,HP,3303SDW Color,7.300.000
+Printer,HP,3303FDN Color,7.700.000
+Printer,HP,3303FDW Color,8.150.000
+Printer,HP,4303DW Color,13.500.000
+Printer,HP,4303FDW Color,16.750.000
+Printer,HP,M480F Color,12.500.000
+Printer,HP,5800DN Color,35.370.000
+Printer,HP,6800DN Color,61.510.000
+Printer,HP,M776DN Color,75.900.000
+Scanner,HP,Pro 2000 S2,4200000
+Scanner,HP,Pro 3000 S4,6500000
+Scanner,HP,Pro N4000 SNW1,9300000
+Scanner,HP,Ent 5000 S5,10150000
+Scanner,HP,Ent N7000 SNW1,15300000
+Scanner,HP,Ent 7000 S3,12500000
+Scanner,HP,Pro 2600 F1,7000000
+Scanner,HP,Pro 3600 F1,10200000
+Scanner,HP,Pro 4600 FN1,12900000
+Scanner,HP,N6600 fnw1,16200000
+Scanner,HP,Flow 8500 FN2,44600000
+Scanner,HP,Flow N9120 FN2,46900000
+Toner,HP SUPPLIES,05A,1999200
+Toner,HP SUPPLIES,14A,4659900
+Toner,HP SUPPLIES,17A,1372000
+Toner,HP SUPPLIES,19A drum,1558200
+Toner,HP SUPPLIES,107A,720300
+Toner,HP SUPPLIES,110A,769300
+Toner,HP SUPPLIES,12A,1764000
+Toner,HP SUPPLIES,136A,852600
+Toner,HP SUPPLIES,136X,1470000
+Toner,HP SUPPLIES,145A,1136800
+Toner,HP SUPPLIES,147A,3782800
+Toner,HP SUPPLIES,151A,1901200
+Toner,HP SUPPLIES,26A,2592100
+Toner,HP SUPPLIES,335A black,602700
+Toner,HP SUPPLIES,336A,602700
+Toner,HP SUPPLIES,35A,1533700
+Toner,HP SUPPLIES,36A,1764000
+Toner,HP SUPPLIES,37A,3890600
+Toner,HP SUPPLIES,48A,1029000
+Toner,HP SUPPLIES,53A,2224600
+Toner,HP SUPPLIES,55A,2366700
+Toner,HP SUPPLIES,76A,1842400
+Toner,HP SUPPLIES,78A,1612100
+Toner,HP SUPPLIES,79A,1220644
+Toner,HP SUPPLIES,80A,2322600
+Toner,HP SUPPLIES,81A,3856300
+Toner,HP SUPPLIES,83A,1430800
+Toner,HP SUPPLIES,85A,1504300
+Toner,HP SUPPLIES,87A,4846100
+Toner,HP SUPPLIES,89A,3072300
+Toner,HP SUPPLIES,90A,3885700
+Toner,HP SUPPLIES,93A,3915100
+Toner,HP SUPPLIES,103A,215600
+Toner,HP SUPPLIES,103AD,401800
+Toner,HP SUPPLIES,104A drum,1127000
+Toner,HP SUPPLIES,30A,1396500
+Toner,HP SUPPLIES,32A drum,1901200
+Toner Color,HP SUPPLIES,119A bk,837900
+Toner Color,HP SUPPLIES,119A c/m/y,921200
+Toner Color,HP SUPPLIES,120A drum,1626800
+Toner Color,HP SUPPLIES,126A bk,1156400
+Toner Color,HP SUPPLIES,126A c/m/y,1288700
+Toner Color,HP SUPPLIES,126A drum,1827700
+Toner Color,HP SUPPLIES,130A bk,1274000
+Toner Color,HP SUPPLIES,130A c/m/y,1313200
+Toner Color,HP SUPPLIES,131A bk,1538600
+Toner Color,HP SUPPLIES,131A c/m/y,1930600
+Toner Color,HP SUPPLIES,201A bk,1533700
+Toner Color,HP SUPPLIES,201A c/m/y,1808100
+Toner Color,HP SUPPLIES,202A bk,1352400
+Toner Color,HP SUPPLIES,202A c/m/y,1592500
+Toner Color,HP SUPPLIES,204A bk,1063300
+Toner Color,HP SUPPLIES,204A c/m/y,1161300
+Toner Color,HP SUPPLIES,206A bk,1303400
+Toner Color,HP SUPPLIES,206A c/m/y,1533700
+Toner Color,HP SUPPLIES,212A bk,3371200
+Toner Color,HP SUPPLIES,212A c/m/y,4076800
+Toner Color,HP SUPPLIES,213A bk,2268700
+Toner Color,HP SUPPLIES,213A c/m/y,3204600
+Toner Color,HP SUPPLIES,215A bk,1014300
+Toner Color,HP SUPPLIES,215A c/M/Y,1097600
+Toner Color,HP SUPPLIES,222A bk,1019200
+Toner Color,HP SUPPLIES,222A c/m/y,1213240
+Toner Color,HP SUPPLIES,230A bk,1494500
+Toner Color,HP SUPPLIES,230A c/m/y,1813000
+Toner Color,HP SUPPLIES,307A bk,3410400
+Toner Color,HP SUPPLIES,307A c/m/y,6002500
+Toner Color,HP SUPPLIES,410A bk,1930600
+Toner Color,HP SUPPLIES,410A c/m/y,2499000
+Toner Color,HP SUPPLIES,416A bk,1465100
+Toner Color,HP SUPPLIES,416A c/m/y,1896300
+Toner Color,HP SUPPLIES,507A bk,3356500
+Toner Color,HP SUPPLIES,507A c/m/y,4998000
+Toner Color,HP SUPPLIES,305A bk,1891400
+Toner Color,HP SUPPLIES,305A c/m/y,2695000
+Toner Color,HP SUPPLIES,508A bk,3479000
+Toner Color,HP SUPPLIES,508a c/m/y,4361000
+Cartridge Designjet,HP SUPPLIES,711 29ml CYAN,535000
+Cartridge Designjet,HP SUPPLIES,711 29ml MAGENTA,535000
+Cartridge Designjet,HP SUPPLIES,711 29ml YELLOW,535000
+Cartridge Designjet,HP SUPPLIES,711b 38ml BLACK,620000
+Cartridge Designjet,HP SUPPLIES,711b 80ml BLACK,960000
+Cartridge Designjet,HP SUPPLIES,711 printhead,4475000
+Cartridge Designjet,HP SUPPLIES,712 29ml cmy,425000
+Cartridge Designjet,HP SUPPLIES,712b 38ml bk,490000
+Cartridge Designjet,HP SUPPLIES,712b 80ml bk,680000
+Cartridge Designjet,HP SUPPLIES,713 printhead,3580000
+Cartridge Designjet,HP SUPPLIES,72 130ml cmy,1480000
+Cartridge Designjet,HP SUPPLIES,72 130ml mb pb gray,1480000
+Cartridge Designjet,HP SUPPLIES,72 gray - pb,1670000
+Cartridge Designjet,HP SUPPLIES,72 mag - cy,1670000
+Cartridge Designjet,HP SUPPLIES,72 mb - yel,1670000
+Cartridge Designjet,HP SUPPLIES,727 130ml cmy gray mb pb,1515000
+Cartridge Designjet,HP SUPPLIES,727 330ml cmy gray mb pb,3165000
+Cartridge Designjet,HP SUPPLIES,727 printhead,6365000
+Cartridge Designjet,HP SUPPLIES,728 130ml cmy mb,1550000
+Cartridge Designjet,HP SUPPLIES,728 330ml cmy mb,3195000
+Cartridge Designjet,HP SUPPLIES,729 printhead,7990000
+Cartridge Designjet,HP SUPPLIES,730 130ml cmy mb pb,1265000
+Cartridge Designjet,HP SUPPLIES,730 330ml cmy mb pb,2400000
+Cartridge Designjet,HP SUPPLIES,731 printhead,1840000
+Cartridge Designjet,HP SUPPLIES,745 130ml cmy mb pb cr,1810000
+Cartridge Designjet,HP SUPPLIES,745 330ml cmy mb pb cr,2655000
+Cartridge Designjet,HP SUPPLIES,746 330ml cmy mb pb cr,1995000
+Cartridge Designjet,HP SUPPLIES,746 printhead,1650000
+Ink Cartridge,HP SUPPLIES,M0h50aa cl,158760
+Ink Cartridge,HP SUPPLIES,M0h51aa bk,158760
+Ink Cartridge,HP SUPPLIES,3JB06AA combo,323400
+Ink Cartridge,HP SUPPLIES,X4e75aa bk,161700
+Ink Cartridge,HP SUPPLIES,3YP17AA clr,426300
+Ink Cartridge,HP SUPPLIES,gt53 bk,91140
+Ink Cartridge,HP SUPPLIES,gt53xl bk,103880
+Ink Cartridge,HP SUPPLIES,gt52 c/m/y,93100
+Ink Cartridge,HP SUPPLIES,682 black,161700
+Ink Cartridge,HP SUPPLIES,682 color,161700
+Ink Cartridge,HP SUPPLIES,680 bk,151900
+Ink Cartridge,HP SUPPLIES,680 cl,151900
+Ink Cartridge,HP SUPPLIES,803 bk eco,171500
+Ink Cartridge,HP SUPPLIES,803 cl,274400
+Ink Cartridge,HP SUPPLIES,678 bk/cl,163660
+Ink Cartridge,HP SUPPLIES,704 bk,156800
+Ink Cartridge,HP SUPPLIES,704 cl,161700
+Ink Cartridge,HP SUPPLIES,46 bk/cl,169540
+Ink Cartridge,HP SUPPLIES,802 bk small,149940
+Ink Cartridge,HP SUPPLIES,802 cl small,235200
+Ink Cartridge,HP SUPPLIES,802 bk,284200
+Ink Cartridge,HP SUPPLIES,802 cl,470400
+Ink Cartridge,HP SUPPLIES,62 bk,372400
+Ink Cartridge,HP SUPPLIES,62 cl,445900
+Ink Cartridge,HP SUPPLIES,685 black,142100
+Ink Cartridge,HP SUPPLIES,685 cmy,93590
+Ink Cartridge,HP SUPPLIES,45 bk,960400
+Ink Cartridge,HP SUPPLIES,932xl bk,862400
+Ink Cartridge,HP SUPPLIES,933xl c/m/y,416500
+Ink Cartridge,HP SUPPLIES,955xl bk,735000
+Ink Cartridge,HP SUPPLIES,955xl c/m/y,573300
+Ink Cartridge,HP SUPPLIES,975x black,2111900
+Ink Cartridge,HP SUPPLIES,975x c/m/y,2028600
+Ink Cartridge,HP SUPPLIES,938 black,617400
+Ink Cartridge,HP SUPPLIES,938 cmy,392000
+Ink Cartridge,HP SUPPLIES,938e black,1097600
+Ink Cartridge,HP SUPPLIES,938e cmy,784000
+Printer,Canon,E470 Green,950000
+Printer,Canon,IX6770,3750000
+Printer,Canon,G1010,1075000
+Printer,Canon,G2010,1650000
+Printer,Canon,G3010,2200000
+Printer,Canon,G3730,-
+Printer,Canon,G4770,-
+Printer,Canon,G4780,3750000
+Printer,Canon,LBP6030,1775000
+Printer,Canon,MF3010,3450000
+Printer,Canon,MFP643CDW,6500000
+Scanner,Canon,LIDE 300,995000
+Scanner,Canon,LIDE 400,1475000
+Cartridge,Canon,PG 810 BK,235000
+Cartridge,Canon,PG 811 COLOR,285000
+Cartridge,Canon,BH7 Black,330000
+Cartridge,Canon,CH7 Color,365000
+Cartridge,Canon,BH70 Black,425000
+Cartridge,Canon,CH70 Color,440000
+Cartridge,Canon,790 BK,105000
+Cartridge,Canon,790 CMY,105000
+Tinta,Canon,71 BK,106000
+Tinta,Canon,71 CMYK,106000
+Tinta,Canon,PG47 Black,130000
+Tinta,Canon,PG57 Color,230000
+Printhead,Canon,745s black,115000
+Printhead,Canon,746s color,170000
+Printhead,Canon,745 black,235000
+Printhead,Canon,746 color,335000
+Maintenance Cartridge,Canon,MCG02,100000
+Maintenance Cartridge,Canon,MCG04,-
+Printer Inkjet,Brother,T230,1950000
+Printer Inkjet,Brother,T430W,2130000
+Printer Inkjet,Brother,T530DW,3250000
+Printer Inkjet,Brother,T730,3900000
+Printer Inkjet,Brother,T830DW,4600000
+Printer Inkjet,Brother,T930DW,5430000
+Printer Inkjet,Brother,J3540,6500000
+Printer Inkjet,Brother,T4000DW,6850000
+Printer Inkjet,Brother,T4500DW,13250000
+Printer Laserjet,Brother,HL-1201,1325000
+Printer Laserjet,Brother,L2540DW,3300000
+Printer Laserjet,Brother,B7640,3400000
+Printer Laserjet,Brother,L8340,9150000
+Scanner,Brother,DS640,1950000
+Scanner,Brother,DS940DW,3160000
+Scanner,Brother,ADS1300,4400000
+Scanner,Brother,ADS1350W,4825000
+Scanner,Brother,ADS1800W,5275000
+Scanner,Brother,ADS3100,5650000
+Scanner,Brother,ADS3350W,8475000
+Scanner,Brother,ADS4300N,10000000
+Scanner,Brother,ADS4700W,13125000
+Scanner,Brother,ADS4900,17700000
+Tinta,Brother,D60BK,107000
+Tinta,Brother,BT5000 CMY,107000
+Tinta,Brother,BTD-100 BLACK,106000
+Tinta,Brother,BTD-100 CMY,106000
+Cartridge,Brother,LC462 BLACK,130000
+Cartridge,Brother,LC462 CMY,115000
+Toner,Brother,TN2356,405000
+Toner,Brother,DR1080,470000
+Toner,Brother,TN1080,315000
+Toner,Brother,TN-B022,310000
+Toner,Brother,TN-B027,160000
+Toner Color,Brother,TN269 Black,790000
+Toner Color,Brother,TN269 CMY,795000
+Toner Color,Brother,TN263 black,790000
+Toner Color,Brother,TN263 CMY,950000
+Toner Color,Brother,TN269 Black,795000
+Toner Color,Brother,TN269 CMY,878000
+Toner Color,Brother,TN269 XL Black,1115000
+Toner Color,Brother,TN269 XL CMY,1270000
+Printer,IWARE,J200,755000
+Printer,IWARE,IW-800,1350000
+Printer,IWARE,K-200U,599000
+Printer,IWARE,IW-8220,750000
+Printer,IWARE,DS260,770000
+Printer,IWARE,C58XS,220000
+Printer,IWARE,C58BT,250000
+Printer,IWARE,IW-58BC,260000
+Printer,IWARE,MP-58TT,275000
+Printer,XPRINTER,XP-58IIZ,255000
+Printer,XPRINTER,XP-4601B,1050000
+Printer,XPRINTER,XP-420B,1075000
+Printer,IWARE,CD 408,400000
+Mouse,LOGITECH,MouseLogitech B100 USB,55000
+Mouse,LOGITECH,Mouse Logitech M90,51000
+Mouse,LOGITECH,Mouse Logitech M100R USB,76000
+Mouse,LOGITECH,Mouse Logitech Wireless M170,120000
+Mouse,LOGITECH,Mouse Logitech Wireless M171,120000
+Mouse,LOGITECH,Mouse Logitech Wireless M185,145000
+Mouse,LOGITECH,Mouse Logitech Wireless M190,160000
+Mouse,LOGITECH,Mouse Logitech Wireless M235 (Black Blue Red),190000
+Mouse,LOGITECH,Mouse Logitech Wireless M331 Silent Mouse,215000
+Mouse,LOGITECH,Mouse Logitech Wireless M196 Bluetooth (Black White Rose),150000
+Mouse,LOGITECH,Mouse Logitech Wireless M240 Bluetooth Silent (Black White Rose),205000
+Mouse,LOGITECH,Mouse Logitech Wireless M350s Pebble Bluetooth (Tonal White Tonal Rose Tonal Graphite),310000
+Mouse,LOGITECH,Mouse Logitech Bluetooth M-650L Bluetooth,425000
+Mouse,LOGITECH,Mouse Logitech Bluetooth M-650 Bluetooth (Graphite Rose Off White),425000
+Mouse,LOGITECH,POP Mouse with Emoji Bluetooth (Blast Yellow Daydream Mint Hearbreaker Rose),373000
+Mouse,LOGITECH,POP Mouse with Emoji Bluetooth (White Graphite Rose Lilac),390000
+Mouse,LOGITECH,Mouse Logitech Wireless MX Anywhere 3S (Graphite Pale Grey Rose),1054000
+Mouse,LOGITECH,Mouse Logitech Wireless MX MASTER 3 FOR MAC (Pale Grey),1600000
+Mouse,LOGITECH,Mouse Logitech Wireless ERGONOMIC VERTICAL LIFT (Graphite Pale Grey Rose),860000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming G102 RGB (Black - White),240000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming G304 (Black - White),440000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming G309 (Black - White),1070000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming G402,454000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming G703 Hero Wireless,
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming Wireless G705,1494000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming Wireless G 502 X Plus (Black - White),2052000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming Wireless Lightspeed G 502 X (Black - White),2066000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming Wireless Pro X Superlight 2 (Black - White - Magenta),2052000
+Mouse Gaming,LOGITECH,Mouse Logitech Gaming Wireless Pro X Superlight 2 Dex (Black - White - Magenta),2200000
+Keyboard,LOGITECH,Keyboard Logitech K-120 USB,106000
+Keyboard,LOGITECH,Keyboard Logitech K-270 Wireless,281000
+Keyboard,LOGITECH,Keyboard Logitech Touch K-400 PLUS Wireless (Black White),491000
+Keyboard,LOGITECH,Keyboard Logitech Bluetooth Multi Device K380 (Rose Black Offwhite Blue),250000
+Keyboard,LOGITECH,Keyboard Logitech Bluetooth Multi Device K380s (Tonal Graphite Tonal White Tonal Rose),495000
+Keyboard,LOGITECH,Keyboard Logitech Multi Device K580 Bluetooth (Graphite Off White),660000
+Keyboard,LOGITECH,Keyboard Logitech Wireless K650 (Graphite White),675000
+Keyboard,LOGITECH,Keyboard Logitech Wireless Bluetooth POP (Blast Yellow Heartbraker Rose Daydream Mint),925000
+Keyboard,LOGITECH,Keyboard Logitech Wireless Bluetooth POP (Graphite White Rose Lilac),850000
+Keyboard,LOGITECH,Keyboard Logitech Wireless MX Keys S Combo - Graphite,3000000
+Keyboard,LOGITECH,Keyboard Logitech Wireless MX Mini Keys (Graphite Rose Pale Grey),1730000
+Keyboard,LOGITECH,Keyboard Logitech Wireless MX Keys S (Graphite Pale Grey),1675000
+Keyboard,LOGITECH,Keyboard MX Mechanical Tactile Illumaneted Performace,2795000
+Keyboard,LOGITECH,Keyboard Logitech Wireless MX Mechanical Mini Tactile illuminated Performance,2380000
+Keyboard Gaming,LOGITECH,Keyboard Logitech Gaming G213 Cable,695000
+Keyboard Gaming,LOGITECH,Keyboard Logitech Gaming RGB Mechanical G512 (Brown Red Blue),1425000
+Keyboard Gaming,LOGITECH,Keyboard Logitech Gaming G515 Lightspeed TKL (Black White),1900000
+Keyboard Gaming,LOGITECH,Keyboard Logitech Gaming PRO Mechanical - Clicky,1655000
+Keyboard Gaming,LOGITECH,Keyboard Logitech Gaming PRO X TKL Lightspeed Tactile (Black dan White),2695000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-200 USB,245000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-220 Wireless,290000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-235 Wireless,335000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-240 NANO Wireless,335000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-250 Wireless,340000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-270R Wireless,370000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech SILENT MK-295 Wireless,440000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-345 Wireless,460000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-470 Wireless,880000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech MK-540 Wireless,790000
+KEYBOARD MOUSE (COMBO),LOGITECH,Combo Logitech Wireless MX Keys S - Graphite,3000000
+Headset,LOGITECH,Head set Logitech H-110,110000
+Headset,LOGITECH,Head set Logitech H-111,95000
+Headset,LOGITECH,Head set Logitech H-150 (White - Blue),185000
+Headset,LOGITECH,Head set Logitech H-151,184000
+Headset,LOGITECH,Head set Logitech H-340,325000
+Headset,LOGITECH,Head set Logitech H-390 USB (Black - Rose - Off White),485000
+Headset,LOGITECH,Head set Logitech H-540 USB,625000
+Headset,LOGITECH,Headset Logitech Zone Vibe 100 (Graphite - White - Rose),1395000
+Webcam,LOGITECH,Webcam Logitech C270,280000
+Webcam,LOGITECH,Webcam Logitech C505 HD / C505e,
+Webcam,LOGITECH,Webcam Logitech C922 HD Pro Stream,1470000
+Webcam,LOGITECH,Webcam Logitech MX BRIO 4K,2800000
+Webcam,LOGITECH,Webcam Logitech Brio 100 (Graphite - Off White - Rose),460000
+Webcam,LOGITECH,Webcam Logitech Brio 105,490000
+Webcam,LOGITECH,Webcam Logitech Brio 300 (Graphite - Off White - Rose),1000000
+Webcam,LOGITECH,Webcam Logitech Brio 500 (Graphite - Off White - Rose),1815000
+,LOGITECH,,
